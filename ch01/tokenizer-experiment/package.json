@@ -1,0 +1,17 @@
+{
+  "name": "tokjs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "js-tiktoken": "^1.0.21",
+    "llama-tokenizer-js": "^1.2.2",
+    "llama3-tokenizer-js": "^1.2.0"
+  }
+}
