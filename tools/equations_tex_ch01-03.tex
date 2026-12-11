@@ -1,0 +1,169 @@
+% 「AI는 무엇으로 움직이는가」 1~3장 수식 TeX 목록 (amsmath 기준). 번호는 원고의 식 번호와 같다.
+
+% ===== 1장 =====
+% (1.1)
+\begin{equation}\tag{1.1}
+p_i=\dfrac{\exp(z_i/T)}{\sum_{j=1}^{V}\exp(z_j/T)}
+\end{equation}
+
+% (1.2)
+\begin{equation}\tag{1.2}
+H=-\sum_{i}\,p_i\,\log_2 p_i
+\end{equation}
+
+% (1.3)
+\begin{equation}\tag{1.3}
+C_{\mathrm{inf}}\approx 2\,N\,n
+\end{equation}
+
+% (1.4)
+\begin{equation}\tag{1.4}
+C_{\mathrm{train}}\approx 6\,N\,D
+\end{equation}
+
+% (1.5)
+\begin{equation}\tag{1.5}
+L(N,D)=E+\dfrac{A}{N^{\alpha}}+\dfrac{B}{D^{\beta}}
+\end{equation}
+
+% (1.6)
+\begin{equation}\tag{1.6}
+P=\min\left(P_{\mathrm{peak}},\ I\times B_{\mathrm{mem}}\right)
+\end{equation}
+
+% (1.7)
+\begin{equation}\tag{1.7}
+\mathrm{Attention}(Q,K,V)=\mathrm{softmax}\!\left(\dfrac{QK^{\mathrm{T}}}{\sqrt{d_k}}\right)V
+\end{equation}
+
+% (1.8)
+\begin{equation}\tag{1.8}
+M_{\mathrm{KV}}=2\times n_{\mathrm{layer}}\times n_{\mathrm{kv}}\times d_{\mathrm{head}}\times b\times n
+\end{equation}
+
+% ===== 2장 =====
+% (2.1)
+\begin{equation}\tag{2.1}
+E_{\mathrm{cycle}}=Q\,V=C\,V^{2}
+\end{equation}
+
+% (2.2)
+\begin{equation}\tag{2.2}
+N(t)=N_0\times 2^{(t-t_0)/\tau}
+\end{equation}
+
+% (2.3)
+\begin{equation}\tag{2.3}
+P=\alpha\,C\,V^{2}f
+\end{equation}
+
+% (2.4)
+\begin{equation}\tag{2.4}
+\tau_d\approx\dfrac{C\,V}{I_{\mathrm{on}}}
+\end{equation}
+
+% (2.5)
+\begin{equation}\tag{2.5}
+I_{\mathrm{on}}\propto\dfrac{W}{L}\,\mu\,C_{\mathrm{ox}}\,(V-V_{\mathrm{th}})^{2}
+\end{equation}
+
+% (2.6)
+\begin{equation}\tag{2.6}
+\dfrac{(P/A)'}{(P/A)}=\kappa^{2}\left(\dfrac{V'}{V}\right)^{2}
+\end{equation}
+
+% (2.7)
+\begin{equation}\tag{2.7}
+I_D\propto\exp\!\left(\dfrac{q\,(V_G-V_{\mathrm{th}})}{m\,kT}\right),\qquad m=1+\dfrac{C_d}{C_{\mathrm{ox}}}
+\end{equation}
+
+% (2.8)
+\begin{equation}\tag{2.8}
+S=m\,\dfrac{kT}{q}\,\ln 10\;\geq\;\dfrac{kT}{q}\,\ln 10\approx 60\ \mathrm{mV/dec}
+\end{equation}
+
+% (2.9)
+\begin{equation}\tag{2.9}
+\tau_d\propto\dfrac{V_{dd}}{(V_{dd}-V_{\mathrm{th}})^{a}}
+\end{equation}
+
+% (2.10)
+\begin{equation}\tag{2.10}
+P=\alpha\,C\,V_{dd}^{2}f+N\,I_{\mathrm{off}}\,V_{dd}
+\end{equation}
+
+% (2.11)
+\begin{equation}\tag{2.11}
+C_{\mathrm{ox}}=\dfrac{\varepsilon_{\mathrm{ox}}\,\varepsilon_{0}}{t_{\mathrm{ox}}}
+\end{equation}
+
+% (2.12)
+\begin{equation}\tag{2.12}
+\mathcal{T}\approx\exp\!\left(-\dfrac{2\,t_{\mathrm{ox}}\sqrt{2\,m^{*}\phi_B}}{\hbar}\right)
+\end{equation}
+
+% (2.13)
+\begin{equation}\tag{2.13}
+\mathrm{EOT}=t_{\mathrm{hk}}\times\dfrac{\varepsilon_{\mathrm{SiO_2}}}{\varepsilon_{\mathrm{hk}}}
+\end{equation}
+
+% (2.14)
+\begin{equation}\tag{2.14}
+\lambda_n=\sqrt{\dfrac{\varepsilon_{\mathrm{si}}\,t_{\mathrm{si}}\,t_{\mathrm{ox}}}{n\,\varepsilon_{\mathrm{ox}}}}
+\end{equation}
+
+% (2.15)
+\begin{equation}\tag{2.15}
+\Delta V_{\mathrm{th}}\propto\exp\!\left(-\dfrac{L}{2\lambda_n}\right)
+\end{equation}
+
+% (2.16)
+\begin{equation}\tag{2.16}
+L_g=L_0\,r^{\,g}\quad\Longrightarrow\quad r=\left(\dfrac{L_g}{L_0}\right)^{1/g}
+\end{equation}
+
+% (2.17)
+\begin{equation}\tag{2.17}
+D=0.6\times\dfrac{N_{\mathrm{NAND2}}}{A_{\mathrm{NAND2}}}+0.4\times\dfrac{N_{\mathrm{SFF}}}{A_{\mathrm{SFF}}}
+\end{equation}
+
+% ===== 3장 (부록) =====
+% (3.1)
+\begin{equation}\tag{3.1}
+n_i=\sqrt{N_c N_v}\,\exp\!\left(-\frac{E_g}{2kT}\right)
+\end{equation}
+
+% (3.2)
+\begin{equation}\tag{3.2}
+\frac{n_i(T_2)}{n_i(T_1)}\approx\left(\frac{T_2}{T_1}\right)^{3/2}\exp\!\left[-\frac{E_g}{2k}\left(\frac{1}{T_2}-\frac{1}{T_1}\right)\right]
+\end{equation}
+
+% (3.3)
+\begin{equation}\tag{3.3}
+E_d\approx 13.6\ \mathrm{eV}\times\frac{m^{*}/m_0}{\varepsilon_r^{2}}
+\end{equation}
+
+% (3.4)
+\begin{equation}\tag{3.4}
+a_d\approx a_0\times\frac{\varepsilon_r}{m^{*}/m_0}
+\end{equation}
+
+% (3.5)
+\begin{equation}\tag{3.5}
+x^{2}+A\,x=B\,(t+\tau)
+\end{equation}
+
+% (3.6)
+\begin{equation}\tag{3.6}
+x\approx\frac{B}{A}\,(t+\tau)\qquad(\text{thin oxide})
+\end{equation}
+
+% (3.7)
+\begin{equation}\tag{3.7}
+x\approx\sqrt{B\,t}\qquad(\text{thick oxide})
+\end{equation}
+
+% (3.8)
+\begin{equation}\tag{3.8}
+C_s=k\,C_0\,(1-f)^{k-1}
+\end{equation}

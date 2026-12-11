@@ -1,0 +1,10 @@
+{
+ "3.1": "n_i=\\sqrt{N_c N_v}\\,\\exp\\!\\left(-\\frac{E_g}{2kT}\\right)",
+ "3.2": "\\frac{n_i(T_2)}{n_i(T_1)}\\approx\\left(\\frac{T_2}{T_1}\\right)^{3/2}\\exp\\!\\left[-\\frac{E_g}{2k}\\left(\\frac{1}{T_2}-\\frac{1}{T_1}\\right)\\right]",
+ "3.3": "E_d\\approx 13.6\\ \\mathrm{eV}\\times\\frac{m^{*}/m_0}{\\varepsilon_r^{2}}",
+ "3.4": "a_d\\approx a_0\\times\\frac{\\varepsilon_r}{m^{*}/m_0}",
+ "3.5": "x^{2}+A\\,x=B\\,(t+\\tau)",
+ "3.6": "x\\approx\\frac{B}{A}\\,(t+\\tau)\\qquad(\\text{thin oxide})",
+ "3.7": "x\\approx\\sqrt{B\\,t}\\qquad(\\text{thick oxide})",
+ "3.8": "C_s=k\\,C_0\\,(1-f)^{k-1}"
+}

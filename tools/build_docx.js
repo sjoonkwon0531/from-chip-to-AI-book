@@ -63,6 +63,15 @@ function eqPara(id) {
       transformation: { width: Math.round(wpx), height: Math.round(wpx * h / w) } })] });
 }
 
+let TEX = null;
+function texPara(id) {
+  if (TEX === null) { const p = path.join(eqdir, 'tex.json'); TEX = fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {}; }
+  const t = TEX[id];
+  if (!t) return null;
+  return new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 0, after: 120 },
+    children: [new TextRun({ text: `TeX (${id}): ${t}`, font: 'Consolas', size: 16, color: '595959' })] });
+}
+
 function figParas(file, num, caption) {
   const p = path.join(figdir, file);
   const { w, h } = pngSize(p);
@@ -84,7 +93,7 @@ function boxTable(kind, num, title, lines) {
                new TextRun({ text: `[${kind}] `, bold: true, font: FONT, size: 22 }),
                ...runs(title, { size: 22, bold: true })] })];
   for (const l of lines) {
-    if (l.startsWith('@eq ')) { kids.push(eqPara(l.slice(4).trim())); continue; }
+    if (l.startsWith('@eq ')) { const id = l.slice(4).trim(); kids.push(eqPara(id)); const tp = texPara(id); if (tp) kids.push(tp); continue; }
     const bullet = l.startsWith('- ');
     const t = bullet ? l.slice(2) : l;
     kids.push(new Paragraph({ alignment: AlignmentType.JUSTIFIED,
@@ -124,7 +133,7 @@ for (let i = 0; i < lines.length; i++) {
   if (!line.trim()) continue;
   let m;
   if ((m = line.match(/^#T (.*)/))) {
-    chap = (m[1].match(/Chapter (\d+)/) || [, '1'])[1];
+    chap = (m[1].match(/(\d+)장/) || m[1].match(/Chapter (\d+)/) || [, '1'])[1];
     body.push(new Paragraph({ heading: HeadingLevel.HEADING_1, spacing: { after: 160 },
       children: [new TextRun({ text: m[1], bold: true, font: FONT, size: 28 })] }));
   } else if ((m = line.match(/^#Q (.*)/))) {
@@ -163,7 +172,7 @@ for (let i = 0; i < lines.length; i++) {
   } else if ((m = line.match(/^@fig ([^|]+)\|([^|]+)\|(.*)/))) {
     body.push(...figParas(m[1], m[2], m[3]));
   } else if ((m = line.match(/^@eq (.*)/))) {
-    body.push(eqPara(m[1].trim()));
+    body.push(eqPara(m[1].trim())); { const tp = texPara(m[1].trim()); if (tp) body.push(tp); }
   } else if ((m = line.match(/^@red (.*)/))) {
     body.push(new Paragraph({ spacing: BODY_SP, children: [new TextRun({ text: m[1], font: FONT, size: 20, color: 'C00000' })] }));
   } else if ((m = line.match(/^@fn (\d+) (.*)/))) {
