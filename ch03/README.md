@@ -17,4 +17,4 @@ cd ch03/scripts && python3 make_figs3.py
 cd ../equations && python3 make_eqs.py   # PNG, tex.json, TeX 목록
 ```
 
-`equations/tex.json`에는 각 식의 TeX 코드가 들어 있습니다. 출판사 조판용 1~3장 전체 목록은 `tools/equations_tex_ch01-03.tex`입니다.
+`equations/tex.json`에는 각 식의 TeX 코드가 들어 있습니다. 출판사 조판용 1~3장 전체 목록은 `tools/equations_tex_ch01-04.tex`입니다.

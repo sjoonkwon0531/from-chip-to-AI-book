@@ -1,0 +1,11 @@
+{
+ "4.1": "R=k_1\\,\\frac{\\lambda}{\\mathrm{NA}}",
+ "4.2": "\\mathrm{DOF}=k_2\\,\\frac{\\lambda}{\\mathrm{NA}^{2}}",
+ "4.3": "\\mathrm{NA}=n\\,\\sin\\theta",
+ "4.4": "T=R_m^{\\,N}",
+ "4.5": "N_{\\mathrm{ph}}=\\frac{E_{\\mathrm{dose}}\\,a}{hc/\\lambda}",
+ "4.6": "\\frac{\\sigma_N}{N_{\\mathrm{ph}}}=\\frac{1}{\\sqrt{N_{\\mathrm{ph}}}}",
+ "4.7": "Y=\\exp\\left(-D_0\\,A\\right)",
+ "4.8": "Y=\\left(\\frac{1-e^{-D_0 A}}{D_0\\,A}\\right)^{2}",
+ "4.9": "N_{\\mathrm{die}}\\approx\\frac{\\pi d^{2}}{4A}-\\frac{\\pi d}{\\sqrt{2A}}"
+}
